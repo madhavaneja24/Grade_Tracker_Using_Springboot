@@ -1,0 +1,10 @@
+com\example\gradetracker\controller\AuthController.class
+com\example\gradetracker\service\UserService.class
+com\example\gradetracker\controller\StudentController.class
+com\example\gradetracker\GradeTrackerApplication.class
+com\example\gradetracker\repository\StudentRepository.class
+com\example\gradetracker\controller\TeacherController.class
+com\example\gradetracker\service\StudentService.class
+com\example\gradetracker\repository\UserRepository.class
+com\example\gradetracker\model\User.class
+com\example\gradetracker\model\Student.class
